@@ -1,4 +1,3 @@
 Welcome to the angularspree wiki!
 
-Pages:-
-* 
+[Installation guide](https://github.com/aviabird/angularspree/wiki/Installation-Guide)
