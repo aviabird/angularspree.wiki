@@ -1,6 +1,3 @@
-Aviacommerce Front end Installation
-===
-
 - git clone `git@github.com:aviabird/angularspree.git`
 - cd angularspree
 - `yarn install` or `npm i`
